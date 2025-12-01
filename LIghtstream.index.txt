@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>:Light stream Finance — Simple. Fast. Trusted Loans</title>
+  <meta name="description" content="Angel One Finance offers personal, business, auto and mortgage loans with fast approvals and competitive rates.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0f172a;--card:#0b1220;--accent:#06b6d4;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#e6eef6;background:linear-gradient(180deg,#071124 0%, #071a2a 60%)}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;color:#031124;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:20px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:24px}
+    .card{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 6px 24px rgba(2,6,23,0.6);}
+    h1{color:#fff;margin:0 0 12px;font-size:28px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;padding:12px 18px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#031124;font-weight:600;text-decoration:none}
+    .features{display:flex;gap:12px;margin-top:18px}
+    .feature{background:var(--glass);padding:12px;border-radius:10px;color:var(--muted);flex:1}
+    form label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#e6eef6;margin-bottom:12px}
+    .small{font-size:13px;color:var(--muted)}
+    .calc-row{display:flex;gap:8px}
+    .calc-row > *{flex:1}
+    .btn-primary{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:#031124;font-weight:700;border:none;cursor:pointer}
+    section.services{margin-top:38px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    .service{background:var(--card);padding:18px;border-radius:12px}
+    footer{margin-top:36px;padding:18px 0;color:var(--muted);font-size:13px;border-top:1px solid rgba(255,255,255,0.02)}
+    .testimonial{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:10px;color:var(--muted)}
+    @media(max-width:900px){.hero{grid-template-columns:1fr} .grid{grid-template-columns:1fr} }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FinancialService",
+    "name":"Light Stream ",
+    "url":"https://example.com",
+    "logo":"https://example.com/logo.png",
+    "description":"Fast, transparent loans for personal, business, auto and home needs.",
+    "telephone":"+1-912-216-2354",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"1200 Finance Ave",
+      "addressLocality":"New York",
+      "addressRegion":"NY",
+      "postalCode":"10001",
+      "addressCountry":"US"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">AO</div>
+        <div>
+          <div style="font-weight:700;color:#fff">Angel One Finance</div>
+          <div class="small">Simple. Fast. Trusted.</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#apply">Apply</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="card">
+            <h1>Loans that move with your life</h1>
+            <p class="lead">Fast approvals, clear terms and competitive rates — personal, business, auto and mortgage loans tailored to your needs.</p>
+            <div class="features">
+              <div class="feature">Instant pre-approval</div>
+              <div class="feature">Flexible repayment</div>
+              <div class="feature">Secure & compliant</div>
+            </div>
+            <div style="margin-top:16px">
+              <a class="cta" href="#apply">Get Pre-Qualified</a>
+            </div>
+          </div>
+
+          <section id="services" class="services">
+            <h2 style="color:#fff;margin:16px 0 6px">Our Services</h2>
+            <div class="grid">
+              <div class="service">
+                <strong>Personal Loans</strong>
+                <p class="small">Unsecured loans for debt consolidation, emergencies, and major purchases.</p>
+              </div>
+              <div class="service">
+                <strong>Business Loans</strong>
+                <p class="small">Working capital, equipment financing and growth funding for small businesses.</p>
+              </div>
+              <div class="service">
+                <strong>Auto & Refinance</strong>
+                <p class="small">Competitive rates for new/used cars and auto refinance options.</p>
+              </div>
+            </div>
+          </section>
+
+          <section style="margin-top:18px">
+            <h2 style="color:#fff;margin:8px 0">What clients say</h2>
+            <div class="testimonial">"Angel One Finance helped me refinance my auto loan — fast, clear process and saved me $80/month." — Maria G.</div>
+          </section>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 style="margin:0 0 8px">Quick Apply</h3>
+            <form id="leadForm" onsubmit="return handleSubmit(event)">
+              <label for="fullname">Full name</label>
+              <input id="fullname" name="fullname" required placeholder="John Doe">
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="you@email.com">
+
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" required placeholder="+1 555 555 5555">
+
+              <label for="loanType">Loan type</label>
+              <select id="loanType" name="loanType">
+                <option>Personal Loan</option>
+                <option>Business Loan</option>
+                <option>Auto Loan</option>
+                <option>Mortgage</option>
+              </select>
+
+              <label for="amount">Requested amount (USD)</label>
+              <input id="amount" name="amount" type="number" min="500" step="100" placeholder="5000">
+
+              <button class="btn-primary" type="submit">Request Pre-Approval</button>
+              <p class="small" style="margin-top:8px">By submitting you agree to our Terms & Privacy. We follow all federal lending regulations.</p>
+            </form>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h4 style="margin:0 0 8px">Loan Calculator</h4>
+            <div>
+              <label>Principal (USD)</label>
+              <input id="calcPrincipal" type="number" value="10000">
+
+              <label>Annual Interest (%)</label>
+              <input id="calcInterest" type="number" step="0.01" value="7.5">
+
+              <label>Term (years)</label>
+              <input id="calcYears" type="number" value="3">
+
+              <div style="display:flex;gap:8px;margin-top:8px">
+                <button class="btn-primary" onclick="calculatePayment()" type="button">Calculate</button>
+                <button class="btn-primary" onclick="clearCalc()" type="button" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)">Clear</button>
+              </div>
+
+              <div id="calcResult" style="margin-top:10px;color:var(--muted)"></div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="apply" style="margin-top:28px">
+        <div class="card">
+          <h2 style="color:#fff;margin:0 0 8px">How it works</h2>
+          <ol style="color:var(--muted);margin:0 0 12px 18px">
+            <li>Complete the quick apply form above</li>
+            <li>We perform a soft credit check for pre-qualification</li>
+            <li>Choose the loan offer and upload documents securely</li>
+            <li>Sign electronically and receive funds</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:20px">
+        <div class="card">
+          <h3 style="color:#fff;margin:0 0 8px">Contact</h3>
+          <p class="small">Phone: +1-912-216-2354 • </p>
+          <p class="small">Address: 1201 Finance Ave, New York, NY 10001</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <span id="year"></span> Angel One Finance. All rights reserved.</div>
+        <div style="color:var(--muted)"><a href="#" style="color:var(--muted);text-decoration:none;margin-right:12px">Privacy</a><a href="#" style="color:var(--muted);text-decoration:none">Terms</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function calculatePayment(){
+      const P = Number(document.getElementById('calcPrincipal').value || 0);
+      const annual = Number(document.getElementById('calcInterest').value || 0);
+      const years = Number(document.getElementById('calcYears').value || 0);
+      if(!P || !annual || !years){ document.getElementById('calcResult').textContent = 'Please enter principal, interest and term.'; return }
+      const r = annual/100/12;
+      const n = years*12;
+      const payment = (P*r) / (1 - Math.pow(1+r, -n));
+      document.getElementById('calcResult').textContent = 'Estimated monthly payment: $' + payment.toFixed(2) + ' • Total paid: $' + (payment*n).toFixed(2);
+    }
+    function clearCalc(){ document.getElementById('calcPrincipal').value=''; document.getElementById('calcInterest').value=''; document.getElementById('calcYears').value=''; document.getElementById('calcResult').textContent = '' }
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = document.getElementById('leadForm');
+      const data = new FormData(form);
+      // Basic client-side validation
+      if(!data.get('fullname') || !data.get('email') || !data.get('phone')){ alert('Please fill required fields.'); return }
+
+      // Here you'd send to your backend endpoint (example commented)
+      // fetch('/api/lead', {method:'POST', body: data})
+      //  .then(r=>r.json()).then(()=>{ showThankYou() })
+
+      // For demo, just show a thank-you message
+      showThankYou();
+      return false;
+    }
+
+    function showThankYou(){
+      const aside = document.querySelector('aside .card');
+      aside.innerHTML = '<h3 style="margin:0 0 8px">Thank you</h3><p class="small">We received your request and will contact you within 1 business day to discuss options and next steps.</p><p class="small">If you need immediate assistance call +1-912-216-2354.</p>';
+    }
+  </script>
+</body>
+</html>
